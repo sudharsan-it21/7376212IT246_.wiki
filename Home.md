@@ -78,3 +78,9 @@ check it by postman api:
 as well as in browser inspect
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c30ebb7e-ed7c-4207-8929-4d02fd2ef4cb)
 
+
+
+
+image
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/8c8d7b9c-f33f-4d47-89ad-d6be3ab01802)
