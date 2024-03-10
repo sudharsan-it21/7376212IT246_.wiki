@@ -25,6 +25,17 @@ Welcome to the 7376212IT246_ wiki!
 
 
 
+LET'S START THE JOURNEY:
+1)DO THE HELLO WORLD PROGRAM:
+             BUILD IT - go build hello.go
+             RUN IT - go run hello.go  
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/18892890-bae5-4586-9530-0cc288799e2f)
+
+
+
+
+
 
 
 
