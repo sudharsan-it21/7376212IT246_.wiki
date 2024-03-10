@@ -26,11 +26,33 @@ Welcome to the 7376212IT246_ wiki!
 
 
 LET'S START THE JOURNEY:
-1)DO THE HELLO WORLD PROGRAM:
-             BUILD IT - go build hello.go
+
+
+  1)DO THE HELLO WORLD PROGRAM:
+             BUILD IT - go build hello.go (you can share the file across the people i.e artifact)
              RUN IT - go run hello.go  
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/23558379-2be8-43ed-af90-ede7f7b821f1)
 
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/18892890-bae5-4586-9530-0cc288799e2f)
+
+
+  2)By running hello.exe we get hello world
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/514a166b-d990-40b8-bc49-3a46d7eb6279)
+
+but by changing the hello.exe we get without build the same output would have been displayed, for github pushing use the .gitignore to avoid this type of .exe file
+
+go mod init hello & go mod tidy (The go mod init command creates a go.mod file to track your code's dependencies (application dependencies)):
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/b474d82f-292b-42fa-9236-d4d3aab1cbd7)
+
+after using external modules i.e go mod init hello & go mod tidy:
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/9faed993-583c-484e-941a-2381c587f151)
+
+
+
+
+
+
 
 
 
