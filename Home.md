@@ -49,6 +49,18 @@ after using external modules i.e go mod init hello & go mod tidy:
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/9faed993-583c-484e-941a-2381c587f151)
 
 
+print the welcome page by using function
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/cfc6a477-25f1-4bf6-827c-896f2e296aca)
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/6313f762-878b-48bc-a04f-6a3307a53072)
+
+output:
+
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/6efdee5e-8412-4a61-a795-9a8758f81f70)
+
+
+
 
 
 
