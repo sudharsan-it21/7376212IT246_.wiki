@@ -62,14 +62,14 @@ output:
 
 
 
+we create http 
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/b47bae05-44fe-4b2a-90eb-32d54d448226)
 
+the corresponding output:
 
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/62338393-cf68-4df9-aa97-199d4510fa6e)
 
-
-
-
-
-
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/ad2a2657-5488-4445-a69e-e90e8ab2ab81)
 
 
 
