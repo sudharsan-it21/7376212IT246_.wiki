@@ -75,4 +75,6 @@ the corresponding output:
 check it by postman api:
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/2061ca9a-18c5-45a2-ba4e-bb8fd1fbd60d)
 
+as well as in browser inspect
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c30ebb7e-ed7c-4207-8929-4d02fd2ef4cb)
 
