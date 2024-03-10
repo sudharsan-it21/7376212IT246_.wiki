@@ -72,5 +72,7 @@ the corresponding output:
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/ad2a2657-5488-4445-a69e-e90e8ab2ab81)
 
 
+check it by postman api:
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/2061ca9a-18c5-45a2-ba4e-bb8fd1fbd60d)
 
 
