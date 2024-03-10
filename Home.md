@@ -5,7 +5,8 @@ Welcome to the 7376212IT246_ wiki!
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/d94abc4a-ffaa-4c34-a2cf-46cda67a7c26)
 
 
-2)INSTALL GO LANG & CHECK THE VERSION OF GO LANG:
+       2)INSTALL GO LANG & CHECK THE VERSION OF GO LANG:
+
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/6fdfbddb-1ec4-4d05-9304-cf9769609103)
 
 
