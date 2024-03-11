@@ -86,6 +86,10 @@ these push file size is low ,these is due to optimization of the Dockerfile
 
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/8c8d7b9c-f33f-4d47-89ad-d6be3ab01802)
 
+run with the port configuration and crete the container:
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/e9f95c9f-2627-4277-a4d5-3dd398a95a7f)
+
+the containerized 
 
 docker push
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c2afc16b-23b6-41ae-9d44-b99478bdaf06)
