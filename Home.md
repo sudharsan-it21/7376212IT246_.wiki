@@ -78,10 +78,12 @@ check it by postman api:
 as well as in browser inspect
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c30ebb7e-ed7c-4207-8929-4d02fd2ef4cb)
 
+these push file size is high
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/23c932fb-88cb-4883-bd5e-a2d910385cd1)
 
 
 
-image
+these push file size is low ,these is due to optimization of the Dockerfile
 
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/8c8d7b9c-f33f-4d47-89ad-d6be3ab01802)
 
