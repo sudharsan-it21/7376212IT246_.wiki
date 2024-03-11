@@ -79,8 +79,7 @@ as well as in browser inspect
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c30ebb7e-ed7c-4207-8929-4d02fd2ef4cb)
 
 these push file size is high
-![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/23c932fb-88cb-4883-bd5e-a2d910385cd1)
-
+![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c0972a08-b4ab-40ef-ad28-94acb842bdb0)
 
 
 these push file size is low ,these is due to optimization of the Dockerfile
