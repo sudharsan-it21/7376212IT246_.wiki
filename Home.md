@@ -86,15 +86,16 @@ As well as in browser inspect
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c30ebb7e-ed7c-4207-8929-4d02fd2ef4cb)
 
            5)DOCKER
+
 These push file size is high
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c0972a08-b4ab-40ef-ad28-94acb842bdb0)
 
 
-these push file size is low ,these is due to optimization of the Dockerfile
+These push file size is low ,these is due to optimization of the Dockerfile
 
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/8c8d7b9c-f33f-4d47-89ad-d6be3ab01802)
 
-Run with the port configuration and crete the container:
+Run with the port configuration and create the container:
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/e9f95c9f-2627-4277-a4d5-3dd398a95a7f)
 
 The containerized in docker
@@ -104,6 +105,6 @@ docker push
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/c2afc16b-23b6-41ae-9d44-b99478bdaf06)
 
 
-docker hub
+Docker hub
 ![image](https://github.com/sudharsan-it21/7376212IT246_/assets/95199551/88342cb3-63ef-4b67-bd5e-89fd345bbbb8)
 
